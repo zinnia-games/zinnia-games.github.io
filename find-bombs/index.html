@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>找炸彈：邏輯推理遊戲 · Find Bombs: Logic Puzzle</title>
+<meta name="description" content="每一橫排、每一直排、每個顏色都藏著一隻炸彈怪，用推理把牠們全部找出來。Zinnia Games 的邏輯推理遊戲。">
+<style>
+  body { font-family: -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+         max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; line-height: 1.75; color: #222; }
+  h1 { font-size: 1.5rem; margin: 0; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  .meta { color: #666; font-size: 0.9rem; margin: 0.25rem 0 0; }
+  .lang { margin: 1rem 0 1.5rem; }
+  .title { display: flex; align-items: center; gap: 1rem; }
+  .title img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+  .hero { width: 100%; height: auto; border-radius: 12px; margin: 1.5rem 0 0.5rem; display: block; }
+  .lead { font-size: 1.1rem; }
+  .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem; margin: 1rem 0; }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; border-radius: 10px; display: block; }
+  .shots figcaption { font-size: 0.85rem; color: #666; text-align: center; margin-top: 0.25rem; }
+  @media (max-width: 34rem) { .shots { grid-template-columns: repeat(2, 1fr); } }
+  hr { margin: 3rem 0; border: none; border-top: 1px solid #ddd; }
+  .note { color: #666; font-size: 0.9rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #161616; color: #e6e6e6; }
+    .meta, .shots figcaption, .note { color: #aaa; }
+    hr { border-top-color: #444; }
+    a { color: #8ab4f8; }
+  }
+</style>
+</head>
+<body>
+
+<p class="lang"><a href="../">Zinnia Games</a> · <a href="#zh">繁體中文</a> · <a href="#en">English</a></p>
+
+<section id="zh">
+<div class="title">
+  <img src="img/icon.png" alt="找炸彈的圖示">
+  <div>
+    <h1>找炸彈：邏輯推理遊戲</h1>
+    <p class="meta">開發者：Zinnia Games　平台：Android（Google Play 封閉測試中，<a href="#test">可以加入</a>）</p>
+  </div>
+</div>
+
+<img class="hero" src="img/feature-zh.jpg" width="1024" height="500" alt="找炸彈：找出藏起來的炸彈怪">
+
+<p class="lead">每一橫排、每一直排、每個顏色都藏著一隻炸彈怪，用推理把牠們全部找出來！</p>
+<p>這是爸爸和女兒一起想出來的遊戲。</p>
+
+<h2>怎麼玩</h2>
+<p>盤面被分成一塊塊顏色。每一橫排、每一直排、每一種顏色，都剛好藏著一隻炸彈怪，而且兩隻炸彈怪不會靠在一起（斜角也不行）。用推理找出牠們的位置：點一下畫叉做記號，連點兩下挖開。挖錯會扣一顆心，三顆心用完就會爆炸！</p>
+<p>每一關都保證只有一個解，只靠推理就能解開，不需要猜。</p>
+
+<div class="shots">
+  <figure><img src="img/06-board-marks.jpg" width="540" height="960" loading="lazy" alt="推理到一半、畫了叉的盤面"><figcaption>推理中的盤面</figcaption></figure>
+  <figure><img src="img/02-seal.jpg" width="540" height="960" loading="lazy" alt="照順序貼上封印符的封印挑戰"><figcaption>封印挑戰</figcaption></figure>
+  <figure><img src="img/03-bestiary.jpg" width="540" height="960" loading="lazy" alt="收集炸彈怪的圖鑑"><figcaption>圖鑑</figcaption></figure>
+  <figure><img src="img/05-daily.jpg" width="540" height="960" loading="lazy" alt="每日挑戰的盤面"><figcaption>每日挑戰</figcaption></figure>
+</div>
+
+<h2>遊戲特色</h2>
+<ul>
+  <li>一關一關往上闖；過了第 9 關還有每天一題的每日挑戰，累積完成七天有額外獎勵</li>
+  <li>三種道具幫你解題：雷達、炸彈、透視眼</li>
+  <li>每關都有限時獎勵：在時間內、不靠道具挖出被框起來的那隻炸彈怪，就送一個道具</li>
+  <li>找完之後挑戰封印：照順序幫炸彈怪貼上封印符</li>
+  <li>十二種屬性的炸彈怪，收進圖鑑，還會兩段進化</li>
+  <li>累積星星晉升稱號，換上喜歡的頭像和頭框</li>
+  <li>解一題迷你數獨，就能把心補回來</li>
+  <li>用備份碼保存進度，換手機也能接著玩</li>
+</ul>
+
+<h2>給家長</h2>
+<ul>
+  <li>沒有廣告，不用註冊或登入</li>
+  <li>不收集任何個人資料，不連網也能玩</li>
+  <li>遊戲免費，只有「贊助作者」需要另外付錢；這是自願的，購買前會先出一道給大人回答的題目</li>
+  <li><a href="privacy/">隱私權政策</a></li>
+</ul>
+
+<h2>平台與語言</h2>
+<ul>
+  <li>Android：Google Play 封閉測試中，之後會正式上架</li>
+  <li>iOS：規劃中</li>
+  <li>語言：繁體中文、簡體中文、English、日本語、한국어</li>
+</ul>
+
+<h2 id="test">加入封閉測試</h2>
+<p>找炸彈還沒正式上架，現在可以加入 Google Play 的封閉測試先玩。需要一支 Android 手機（Android 7.0 以上）和 Google 帳號。</p>
+<ol>
+  <li>用手機 Play 商店登入的那個 Google 帳號，打開<a href="https://groups.google.com/g/zinnia-games-testers">測試群組</a>，按「加入群組」。</li>
+  <li>打開<a href="https://play.google.com/apps/testing/com.zinnia.games.findbombs">加入測試的頁面</a>，按「成為測試人員」（畫面是英文時是「Become a tester」）。</li>
+  <li>到 <a href="https://play.google.com/store/apps/details?id=com.zinnia.games.findbombs">Play 商店</a>安裝。如果商店說找不到，請等一下再試。</li>
+</ol>
+<ul>
+  <li>加入群組後，群組管理者（也就是我們）看得到你的 Google 帳號信箱，只用來管理測試，不會用在其他地方；其他成員看不到你的信箱。</li>
+  <li>部分國家或地區（例如美國、日本、巴西）目前還不能加入。</li>
+  <li>測試期間不用買「贊助作者」。</li>
+  <li>玩起來哪裡怪怪的、看不懂，歡迎寫信告訴我們。</li>
+</ul>
+
+<h2>聯絡我們</h2>
+<p>有任何問題，請寫信到 <a href="mailto:zinnia.games.tw@gmail.com">zinnia.games.tw@gmail.com</a>。</p>
+
+<p class="note">炸彈怪的圖是用 AI 畫的。</p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Find Bombs: Logic Puzzle</h1>
+<p class="meta">Developer: Zinnia Games · Platform: Android (closed testing on Google Play, <a href="#test-en">open to join</a>)</p>
+
+<p class="lead">Every row, column and color hides one bomb monster. Use logic to find them all!</p>
+<p>A game dreamed up by a dad and his daughter.</p>
+
+<h2>How to play</h2>
+<p>The board is split into areas of color. Every row, every column and every color hides exactly one bomb monster, and no two bomb monsters touch, not even diagonally. Work out where they are: tap once to mark a cell with a cross, tap twice to dig. Dig in the wrong place and you lose a heart. Lose all three and it all blows up!</p>
+<p>Every board has exactly one solution, so you never have to guess.</p>
+
+<h2>Features</h2>
+<ul>
+  <li>Climb level by level; after level 9, a new Daily Challenge every day, with an extra reward for every seven days cleared</li>
+  <li>Three items to help you: Radar, Bomb and X-ray Eye</li>
+  <li>A timed bonus on every board: dig up the framed monster in time, without items, and win an item</li>
+  <li>After the board, seal the monsters by putting charms on them in the right order</li>
+  <li>Twelve kinds of bomb monsters for your Bomb Monster Collection, each with two evolutions</li>
+  <li>Earn stars to rank up, and pick your favorite avatar and frame</li>
+  <li>Solve a mini sudoku to get your hearts back</li>
+  <li>Save your progress with a backup code and carry on on a new phone</li>
+</ul>
+
+<h2>For parents</h2>
+<ul>
+  <li>No ads, no sign-up, no login</li>
+  <li>No personal data collected; plays offline</li>
+  <li>The game is free. Only "Sponsor the authors" costs money: it is optional, and a question for grown-ups comes before any purchase</li>
+  <li><a href="privacy/#en">Privacy policy</a></li>
+</ul>
+
+<h2>Platforms and languages</h2>
+<ul>
+  <li>Android: in closed testing on Google Play, with a full release to follow</li>
+  <li>iOS: planned</li>
+  <li>Languages: English, Traditional Chinese, Simplified Chinese, Japanese and Korean</li>
+</ul>
+
+<h2 id="test-en">Join the closed test</h2>
+<p>Find Bombs is not released yet, but you can play it now in the closed test on Google Play. You need an Android phone (Android 7.0 or later) and a Google account.</p>
+<ol>
+  <li>Signed in with the Google account your phone's Play Store uses, open the <a href="https://groups.google.com/g/zinnia-games-testers">tester group</a> and tap "Join group".</li>
+  <li>Open the <a href="https://play.google.com/apps/testing/com.zinnia.games.findbombs">test sign-up page</a> and tap "Become a tester".</li>
+  <li>Install it from the <a href="https://play.google.com/store/apps/details?id=com.zinnia.games.findbombs">Play Store</a>. If the store can't find it, wait a little and try again.</li>
+</ol>
+<ul>
+  <li>Once you join the group, its managers (that's us) can see your Google account's email address. We use it only to run the test, for nothing else; other members can't see it.</li>
+  <li>Some countries and regions (for example the United States, Japan and Brazil) can't join yet.</li>
+  <li>You don't need to buy "Sponsor the authors" during the test.</li>
+  <li>If anything feels off or confusing, we'd love to hear about it by email.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions? Write to <a href="mailto:zinnia.games.tw@gmail.com">zinnia.games.tw@gmail.com</a>.</p>
+
+<p class="note">The bomb monster pictures were made with AI.</p>
+</section>
+
+</body>
+</html>
